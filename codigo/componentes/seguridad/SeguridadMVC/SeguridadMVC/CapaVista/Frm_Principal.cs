@@ -186,7 +186,7 @@ namespace Capa_Vista_Seguridad
             this.Close();
         }
 
-
+        
     }
 
 }
