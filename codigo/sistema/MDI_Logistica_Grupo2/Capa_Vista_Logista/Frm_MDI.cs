@@ -168,5 +168,26 @@ namespace Capa_Vista_Logista
             login.ShowDialog();
             this.Close();
         }
+
+        private void consultaBitacoraToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Bitacora frm = new Frm_Bitacora();
+            frm.MdiParent = this;
+            frm.Show();
+        }
+
+        private void cambiarContraseñaToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_cambiar_contrasena frm = new Frm_cambiar_contrasena(1);
+            frm.MdiParent = this;
+            frm.Show();
+        }
+
+        private void crearUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Usuario frm = new Frm_Usuario();
+            frm.MdiParent = this;
+            frm.Show();
+        }
     }
 }
