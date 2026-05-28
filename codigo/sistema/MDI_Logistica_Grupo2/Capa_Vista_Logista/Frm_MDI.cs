@@ -10,7 +10,7 @@ using System.Windows.Forms;
 using Capa_Vista_Seguridad;
 using Capa_Controlador_Seguridad;
 using System.Drawing.Imaging;
-
+using Capa_Vista_mantenimiento;
 
 namespace Capa_Vista_Logista
 {
@@ -186,6 +186,20 @@ namespace Capa_Vista_Logista
         private void crearUsuarioToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Frm_Usuario frm = new Frm_Usuario();
+            frm.MdiParent = this;
+            frm.Show();
+        }
+
+        private void mantenimientoSeccionesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Mantenimiento_Secciones frm = new Frm_Mantenimiento_Secciones();
+            frm.MdiParent = this;
+            frm.Show();
+        }
+
+        private void mantenimientoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Mantenimiento_Secciones frm = new Frm_Mantenimiento_Secciones();
             frm.MdiParent = this;
             frm.Show();
         }
